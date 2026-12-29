@@ -4,9 +4,9 @@ Uma trilha de estudos de Java e Spring Boot em formato de jogo: roadmap, liçõe
 
 Roda no seu computador, sem conta e sem `npm install`. O progresso fica em um arquivo local.
 
-[![Demonstração do app: conceito do dia, trilha, calendário, roadmap, cartões e exercícios](docs/video.gif)](docs/video.mp4)
+[![Demonstração do app: conceito do dia, trilha, calendário, roadmap, cartões e exercícios](docs/video.gif)](https://github.com/sergiomsimoes/roadGameDevMap/raw/main/docs/video.mp4)
 
-▶️ [Ver o vídeo completo, em Full HD e com som](docs/video.mp4)
+⬇️ [Baixar o vídeo completo, em Full HD e com som (8 MB)](https://github.com/sergiomsimoes/roadGameDevMap/raw/main/docs/video.mp4)
 
 ## O que tem
 
