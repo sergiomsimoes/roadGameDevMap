@@ -1,0 +1,1038 @@
+[
+ {
+  "op": "set",
+  "path": "config/plano",
+  "data": {
+   "inicio": "2027-01-04",
+   "meta": "Criar uma central de webhooks: um serviço que recebe avisos de um sistema, entrega em outro, tenta de novo quando falha e guarda o histórico. Com PostgreSQL, segurança, testes, painel web e README, publicada no meu GitHub.",
+   "etapas": [
+    "Voltar ao Java",
+    "Java moderno",
+    "Base do Spring",
+    "API bem feita",
+    "Banco de dados",
+    "Banco em produção",
+    "Testes",
+    "Entrega",
+    "Aquecimento"
+   ],
+   "empurroes": [],
+   "versao": 6,
+   "sobre": [
+    "Como o Java organiza código: projeto, classes, comparação de objetos e coleções.",
+    "Os recursos que aparecem em todo código atual: tipos genéricos, lambdas, streams e erros.",
+    "O framework que as vagas pedem. Ele cria os objetos, lê a configuração e publica as rotas.",
+    "O que separa uma API de estudo de uma API segura, que outra empresa consegue usar.",
+    "Guardar os eventos de verdade, com o Java conversando com o PostgreSQL.",
+    "O que evita evento perdido, entrega em dobro e lentidão quando o sistema cresce.",
+    "A prova de que funciona, repetida sozinha a cada mudança.",
+    "Proteger, mostrar em uma tela e apresentar o projeto para quem vai contratar.",
+    "Opcional, até 3 de janeiro. Leituras curtas para lembrar o básico sem pressa."
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e1-1",
+  "data": {
+   "etapa": 0,
+   "dia": 0,
+   "titulo": "Ambiente e primeiro projeto",
+   "oque": "Instalar o JDK 25 e a IDE, criar um projeto Maven e rodar o main.",
+   "ponte": "Todo projeto Java que você clonar terá um pom.xml ou um build.gradle. É por ele que você descobre o que o sistema usa.",
+   "prova": "O que o Maven faz quando você adiciona uma dependência?",
+   "link": "https://dev.java/learn/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e1-2",
+  "data": {
+   "etapa": 0,
+   "dia": 1,
+   "titulo": "Classes, objetos e records",
+   "oque": "Quando usar classe com estado e quando usar record para dado imutável.",
+   "ponte": "APIs em Spring usam records para os dados que entram e saem. As regras ficam em classes comuns.",
+   "prova": "Por que um record serve bem para transportar dados e mal para uma entidade que muda?",
+   "link": "https://dev.java/learn/records/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e1-3",
+  "data": {
+   "etapa": 0,
+   "dia": 2,
+   "titulo": "equals, hashCode e igualdade",
+   "oque": "Diferença entre == e equals, e por que HashMap depende do hashCode.",
+   "ponte": "É pergunta frequente em entrevista e causa real de item duplicado em Set e Map.",
+   "prova": "Por que dois eventos com o mesmo código podem ser diferentes para o ==?",
+   "link": "https://dev.java/learn/language/oop/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e1-4",
+  "data": {
+   "etapa": 0,
+   "dia": 3,
+   "titulo": "Listas, conjuntos e mapas",
+   "oque": "Escolher entre List, Set e Map, e percorrer cada um.",
+   "ponte": "Trocar uma busca em lista por um Map é das otimizações mais simples e comuns do dia a dia.",
+   "prova": "Qual coleção você usa para achar um evento pelo código, e por quê?",
+   "link": "https://dev.java/learn/api/collections-and-streams/collections-framework/intro/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e1-5",
+  "data": {
+   "etapa": 0,
+   "dia": 5,
+   "titulo": "Prática: eventos no console",
+   "oque": "Modelar Evento, Destino e Tentativa e simular três eventos em memória, com a situação de cada um.",
+   "ponte": "É o começo do seu projeto: um sistema avisa que um pagamento foi aprovado, e a central precisa levar esse aviso até outro.",
+   "prova": "Quem decide se um evento foi entregue: Evento ou Tentativa? Defenda a escolha.",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e2-1",
+  "data": {
+   "etapa": 1,
+   "dia": 0,
+   "titulo": "Generics e Optional",
+   "oque": "Ler e escrever tipos como List<Evento> e tratar ausência com Optional.",
+   "ponte": "O Spring Data devolve Optional quando busca por id. Você vai encontrar isso em quase toda API.",
+   "prova": "O que muda para quem chama um método que devolve Optional?",
+   "link": "https://dev.java/learn/api/collections-and-streams/streams/optionals/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e2-2",
+  "data": {
+   "etapa": 1,
+   "dia": 1,
+   "titulo": "Lambdas",
+   "oque": "Passar comportamento como parâmetro e reconhecer Function, Predicate e Consumer.",
+   "ponte": "A configuração do Spring Security e os testes usam lambda o tempo todo.",
+   "prova": "Transforme um laço com if em um Predicate e explique cada parte.",
+   "link": "https://dev.java/learn/language/fp/lambdas/functional-interfaces/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e2-3",
+  "data": {
+   "etapa": 1,
+   "dia": 2,
+   "titulo": "Streams",
+   "oque": "Filtrar, transformar e agrupar com filter, map e collect.",
+   "ponte": "É a forma mais comum de transformar listas em código Java atual, e cai em teste técnico.",
+   "prova": "Quando você prefere o banco agrupar, em vez de um stream?",
+   "link": "https://dev.java/learn/api/collections-and-streams/streams/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e2-4",
+  "data": {
+   "etapa": 1,
+   "dia": 3,
+   "titulo": "Exceções",
+   "oque": "Diferença entre exceções checadas e não checadas, e quando criar a sua.",
+   "ponte": "Um erro bem nomeado, como DestinoForaDoArException, economiza horas de quem lê o log.",
+   "prova": "Em que ponto do código você captura o erro, e em que ponto deixa subir?",
+   "link": "https://dev.java/learn/exceptions/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e2-5",
+  "data": {
+   "etapa": 1,
+   "dia": 5,
+   "titulo": "Prática: relatório de entregas",
+   "oque": "Calcular a taxa de sucesso e o tempo médio por destino e por dia, usando streams, LocalDate e Duration.",
+   "ponte": "Toda empresa que integra sistemas quer saber qual parceiro mais falha. O relatório responde isso.",
+   "prova": "Qual número deste relatório faria alguém tomar uma decisão?",
+   "link": "https://dev.java/learn/date-time/intro/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e3-1",
+  "data": {
+   "etapa": 2,
+   "dia": 0,
+   "titulo": "Injeção de dependência",
+   "oque": "O que é um bean, quem cria os objetos e por que injetar pelo construtor.",
+   "ponte": "É a ideia central do Spring e das primeiras perguntas em entrevista para a vaga.",
+   "prova": "O que fica mais fácil de testar quando a dependência chega pelo construtor?",
+   "link": "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e3-2",
+  "data": {
+   "etapa": 2,
+   "dia": 1,
+   "titulo": "Projeto Spring Boot",
+   "oque": "Criar o projeto no Spring Initializr e entender starters e autoconfiguração.",
+   "ponte": "É assim que um serviço novo costuma nascer em empresas que usam Spring.",
+   "prova": "O que o Spring Boot configurou sozinho no seu projeto?",
+   "link": "https://spring.io/guides/gs/rest-service",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e3-3",
+  "data": {
+   "etapa": 2,
+   "dia": 2,
+   "titulo": "Configuração e perfis",
+   "oque": "application.yml, variáveis de ambiente e perfis de dev e produção.",
+   "ponte": "O mesmo código roda na sua máquina e na nuvem. Só a configuração muda.",
+   "prova": "Onde fica a senha do banco, e por que não no repositório?",
+   "link": "https://docs.spring.io/spring-boot/reference/features/external-config.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e3-4",
+  "data": {
+   "etapa": 2,
+   "dia": 3,
+   "titulo": "Controllers e HTTP",
+   "oque": "GetMapping, PostMapping, parâmetros de rota e códigos de status.",
+   "ponte": "Toda API REST passa por aqui: a rota diz o que se pede, e o status diz o que aconteceu.",
+   "prova": "Qual status você devolve ao receber um evento, e ao não encontrar um?",
+   "link": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e3-5",
+  "data": {
+   "etapa": 2,
+   "dia": 5,
+   "titulo": "Prática: API de eventos",
+   "oque": "Criar rotas para receber, listar e consultar eventos, ainda em memória, e abrir a página do Swagger com o springdoc.",
+   "ponte": "O Java sai do console: o Swagger mostra suas rotas no navegador, com um botão para testar cada uma.",
+   "prova": "Explique o caminho de uma requisição até a resposta.",
+   "link": "https://springdoc.org/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e4-1",
+  "data": {
+   "etapa": 3,
+   "dia": 0,
+   "titulo": "DTO e validação de entrada",
+   "oque": "Separar o que entra e sai da API do modelo interno e validar tamanho, formato e campos com @Valid.",
+   "ponte": "É também a primeira barreira de segurança: dado de fora só entra depois de conferido.",
+   "prova": "Por que não devolver a entidade direto no JSON?",
+   "link": "https://docs.spring.io/spring-framework/reference/core/validation/beanvalidation.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e4-2",
+  "data": {
+   "etapa": 3,
+   "dia": 1,
+   "titulo": "Camadas: controller, service e repository",
+   "oque": "Onde mora cada responsabilidade e o que não pode vazar entre camadas.",
+   "ponte": "É a estrutura que você vai encontrar na maioria dos projetos Spring, e que esperam de você.",
+   "prova": "Se a regra de nova tentativa mudar, qual arquivo você abre?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e4-3",
+  "data": {
+   "etapa": 3,
+   "dia": 2,
+   "titulo": "Tratamento de erros",
+   "oque": "Centralizar erros com @RestControllerAdvice e responder com ProblemDetail.",
+   "ponte": "ProblemDetail segue um padrão da web para erros, então o cliente trata qualquer falha do mesmo jeito.",
+   "prova": "O que o cliente da API precisa receber quando algo falha?",
+   "link": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-ann-rest-exceptions.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e4-4",
+  "data": {
+   "etapa": 3,
+   "dia": 3,
+   "titulo": "Consumir outra API",
+   "oque": "Chamar um serviço externo com RestClient, com timeout e tratamento de falha.",
+   "ponte": "Pagamento, frete, nota e mapa: quase todo sistema depende de uma API de fora.",
+   "prova": "O que seu serviço faz se o destino demorar 30 segundos?",
+   "link": "https://docs.spring.io/spring-framework/reference/integration/rest-clients.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e4-5",
+  "data": {
+   "etapa": 3,
+   "dia": 5,
+   "titulo": "Prática: entregar o evento assinado",
+   "oque": "Enviar cada evento ao destino, com assinatura, e registrar a tentativa. Use um mock do Postman como destino.",
+   "ponte": "Agora a central faz o que promete: o aviso sai de um sistema e chega a outro.",
+   "prova": "Desenhe o caminho do evento e aponte onde ele pode falhar.",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e5-1",
+  "data": {
+   "etapa": 4,
+   "dia": 0,
+   "titulo": "PostgreSQL sem Docker",
+   "oque": "Instalar o PostgreSQL no Windows, ou criar um banco gratuito no Neon se faltar espaço, e conectar a aplicação.",
+   "ponte": "O Spring só precisa do endereço, do usuário e da senha. Trocar o banco local pelo da nuvem é mudar a configuração.",
+   "prova": "Onde fica a senha do banco para ela não ir parar no GitHub?",
+   "link": "https://www.postgresql.org/download/windows/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e5-2",
+  "data": {
+   "etapa": 4,
+   "dia": 1,
+   "titulo": "Entidades JPA",
+   "oque": "Mapear tabelas com @Entity, @Id e @Column.",
+   "ponte": "A maioria dos sistemas Spring com banco relacional usa JPA com Hibernate.",
+   "prova": "O que o JPA precisa saber para salvar um objeto?",
+   "link": "https://spring.io/guides/gs/accessing-data-jpa",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e5-3",
+  "data": {
+   "etapa": 4,
+   "dia": 2,
+   "titulo": "Relacionamentos",
+   "oque": "OneToMany e ManyToOne entre evento e tentativas, e quem é o dono da relação.",
+   "ponte": "É onde nasce boa parte dos problemas de lentidão com JPA.",
+   "prova": "Quem guarda a chave estrangeira, e como isso aparece no código?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e5-4",
+  "data": {
+   "etapa": 4,
+   "dia": 3,
+   "titulo": "Repositories e consultas",
+   "oque": "JpaRepository, métodos por nome e @Query quando precisar de SQL.",
+   "ponte": "Aqui você aprende quando deixar o Spring escrever o SQL e quando escrever você.",
+   "prova": "Quando você abandona o método por nome e escreve a consulta?",
+   "link": "https://docs.spring.io/spring-data/jpa/reference/jpa/query-methods.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e5-5",
+  "data": {
+   "etapa": 4,
+   "dia": 5,
+   "titulo": "Prática: salvar de verdade",
+   "oque": "Trocar a memória pelo PostgreSQL na central de webhooks.",
+   "ponte": "O contrato da API não muda, só a camada de dados. É o ganho de separar camadas.",
+   "prova": "Quantos arquivos fora do repository você precisou mudar?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e6-1",
+  "data": {
+   "etapa": 5,
+   "dia": 0,
+   "titulo": "Transações",
+   "oque": "O que @Transactional garante e quando acontece o rollback.",
+   "ponte": "Transferir dinheiro entre contas é o exemplo clássico: ou as duas mudam, ou nenhuma.",
+   "prova": "Qual exceção desfaz a transação por padrão, e qual não desfaz?",
+   "link": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e6-2",
+  "data": {
+   "etapa": 5,
+   "dia": 1,
+   "titulo": "Consultas N+1",
+   "oque": "Reconhecer o problema no log de SQL e resolver com join fetch.",
+   "ponte": "Uma tela que faz 201 consultas em vez de uma. É pergunta comum para vaga pleno e sênior.",
+   "prova": "Como você prova, pelo log, que o problema sumiu?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e6-3",
+  "data": {
+   "etapa": 5,
+   "dia": 2,
+   "titulo": "Migrações com Flyway",
+   "oque": "Versionar a estrutura do banco em arquivos SQL.",
+   "ponte": "Cada ambiente aplica sozinho o que falta, e o histórico fica no Git junto com o código.",
+   "prova": "Por que não editar uma migração que já rodou?",
+   "link": "https://docs.spring.io/spring-boot/how-to/data-initialization.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e6-4",
+  "data": {
+   "etapa": 5,
+   "dia": 3,
+   "titulo": "Índices e plano de execução",
+   "oque": "Ler um EXPLAIN e criar o índice certo.",
+   "ponte": "O índice certo leva uma consulta de minutos para segundos. Essa habilidade vale em qualquer stack.",
+   "prova": "O que muda no EXPLAIN depois do índice?",
+   "link": "https://www.postgresql.org/docs/current/using-explain.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e6-5",
+  "data": {
+   "etapa": 5,
+   "dia": 5,
+   "titulo": "Prática: nova tentativa sem duplicar",
+   "oque": "Reenviar os eventos que falharam, com espera maior a cada tentativa e um limite, sem entregar o mesmo evento duas vezes.",
+   "ponte": "Junta fila, idempotência e lock. É a parte difícil do projeto e a que mais rende conversa em entrevista.",
+   "prova": "O que acontece se dois processos pegarem o mesmo evento?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e7-1",
+  "data": {
+   "etapa": 6,
+   "dia": 0,
+   "titulo": "JUnit",
+   "oque": "Escrever testes no formato preparar, executar e conferir.",
+   "ponte": "Teste automatizado é requisito comum em vaga de Java e diferencia um projeto de portfólio.",
+   "prova": "O nome do seu teste conta qual regra ele protege?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e7-2",
+  "data": {
+   "etapa": 6,
+   "dia": 1,
+   "titulo": "Mockito",
+   "oque": "Simular dependências para testar o service isolado.",
+   "ponte": "Você testa o que acontece quando o destino cai sem precisar derrubar nada.",
+   "prova": "O que você simula, e o que nunca deve simular?",
+   "link": "https://site.mockito.org/",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e7-3",
+  "data": {
+   "etapa": 6,
+   "dia": 2,
+   "titulo": "Teste da API",
+   "oque": "Testar rota, status e JSON com MockMvc.",
+   "ponte": "Garante que uma mudança interna não quebrou quem já usa a sua API.",
+   "prova": "Que erro este teste pega e o do service não pega?",
+   "link": "https://spring.io/guides/gs/testing-web",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e7-4",
+  "data": {
+   "etapa": 6,
+   "dia": 3,
+   "titulo": "Teste com banco real",
+   "oque": "Rodar o teste em um segundo banco PostgreSQL, só para testes, limpo a cada execução.",
+   "ponte": "Banco diferente esconde erro de tipo e de concorrência. Em times com Docker, o Testcontainers cria esse banco sozinho.",
+   "prova": "Por que não testar com um banco diferente do de produção?",
+   "link": "https://docs.spring.io/spring-boot/reference/testing/testcontainers.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e7-5",
+  "data": {
+   "etapa": 6,
+   "dia": 5,
+   "titulo": "Prática: cobrir as regras",
+   "oque": "Escrever testes de evento repetido, destino fora do ar, limite de tentativas e id inexistente.",
+   "ponte": "Escreva você os testes. Depois peça à IA os casos que faltaram.",
+   "prova": "Quebre uma regra de propósito: algum teste avisou?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e8-1",
+  "data": {
+   "etapa": 7,
+   "dia": 0,
+   "titulo": "Segurança: quem pode entrar",
+   "oque": "Autenticação, autorização e como proteger uma rota com Spring Security.",
+   "ponte": "Quem consome uma API envia o token. Aqui você fica do lado que valida.",
+   "prova": "Qual a diferença entre responder 401 e 403?",
+   "link": "https://docs.spring.io/spring-security/reference/servlet/getting-started.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e8-2",
+  "data": {
+   "etapa": 7,
+   "dia": 1,
+   "titulo": "Logs que ajudam",
+   "oque": "Níveis de log, o que registrar e o que nunca registrar.",
+   "ponte": "De madrugada, com o sistema fora do ar, o log é tudo o que você tem.",
+   "prova": "Que log você queria ter lido na última falha que investigou?",
+   "link": "https://docs.spring.io/spring-boot/reference/features/logging.html",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e8-3",
+  "data": {
+   "etapa": 7,
+   "dia": 2,
+   "titulo": "Painel da central",
+   "oque": "Uma página com HTML e JavaScript que lista os eventos, destaca as falhas e tem um botão para reenviar.",
+   "ponte": "É a parte que qualquer pessoa enxerga. O Spring entrega a página, e ela consome a sua própria API.",
+   "prova": "O que a tela faz, e o que só o Java pode decidir?",
+   "link": "https://spring.io/guides/gs/serving-web-content",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e8-4",
+  "data": {
+   "etapa": 7,
+   "dia": 3,
+   "titulo": "README que vende o projeto",
+   "oque": "Problema, desenho da arquitetura, decisões, como rodar e o que você faria a seguir.",
+   "ponte": "Quem avalia seu GitHub lê primeiro o README. O desenho mostra que você pensa no sistema inteiro.",
+   "prova": "Um recrutador entende o valor em 30 segundos?",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "path": "temas/e8-5",
+  "data": {
+   "etapa": 7,
+   "dia": 5,
+   "titulo": "Prática: publicar no GitHub",
+   "oque": "Revisar, publicar a central de webhooks e gravar a explicação em voz alta.",
+   "ponte": "É a prova pública de que você entrega um projeto Java do começo ao fim.",
+   "prova": "Explique o projeto inteiro em cinco minutos, sem ler.",
+   "link": "",
+   "estado": "novo"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e1-6",
+  "data": {
+   "etapa": 0,
+   "dia": 4,
+   "titulo": "Interfaces e encapsulamento",
+   "oque": "Esconder o que é interno da classe e combinar o comportamento por uma interface.",
+   "ponte": "No projeto, um Entregador pode enviar por HTTP hoje e por fila amanhã, sem mudar quem usa.",
+   "prova": "O que você consegue trocar sem mexer em quem usa a interface?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e2-6",
+  "data": {
+   "etapa": 1,
+   "dia": 4,
+   "titulo": "Enums",
+   "oque": "Representar um conjunto fechado de valores, como a situação do evento.",
+   "ponte": "Recebido, entregue, falhou: com enum, o compilador impede uma situação que não existe.",
+   "prova": "O que o enum evita que uma String com a situação não evita?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e3-6",
+  "data": {
+   "etapa": 2,
+   "dia": 4,
+   "titulo": "Como o front conversa com o Java",
+   "oque": "O navegador mostra a tela, pede dados à API e recebe JSON. O Java cuida das regras e do banco.",
+   "ponte": "Front e back podem ser projetos separados. O mesmo back-end atende site, celular e outro sistema.",
+   "prova": "O que muda no Java se você trocar a tela inteira?",
+   "link": "https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e4-6",
+  "data": {
+   "etapa": 3,
+   "dia": 4,
+   "titulo": "Segurança: assinatura do webhook",
+   "oque": "Usar uma chave secreta e HMAC para provar quem enviou o aviso e que ninguém mudou o conteúdo.",
+   "ponte": "GitHub e outros serviços assinam os avisos que enviam. Você usa isso na prática desta etapa.",
+   "prova": "Por que a assinatura é calculada sobre o corpo exato que chegou?",
+   "link": "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e5-6",
+  "data": {
+   "etapa": 4,
+   "dia": 4,
+   "titulo": "Pool de conexões",
+   "oque": "Por que a aplicação reaproveita conexões e o que acontece quando elas acabam.",
+   "ponte": "O sistema trava em horário de pico e o banco está ocioso: muitas vezes é o pool.",
+   "prova": "Que sintoma aparece quando o pool esgota?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e6-6",
+  "data": {
+   "etapa": 5,
+   "dia": 4,
+   "titulo": "Lock otimista e pessimista",
+   "oque": "Duas formas de tratar duas pessoas ou processos alterando o mesmo registro.",
+   "ponte": "É o problema de vender o último ingresso para duas pessoas. Você usa isso na prática de nova tentativa.",
+   "prova": "Qual dos dois você usaria na fila de eventos, e por quê?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e7-6",
+  "data": {
+   "etapa": 6,
+   "dia": 4,
+   "titulo": "O que vale a pena testar",
+   "oque": "Muitos testes rápidos de regra, alguns de integração, poucos de ponta a ponta.",
+   "ponte": "Times maduros não buscam 100% de cobertura. Protegem primeiro o que dá prejuízo.",
+   "prova": "Qual regra do seu projeto daria mais prejuízo se quebrasse?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e8-6",
+  "data": {
+   "etapa": 7,
+   "dia": 4,
+   "titulo": "Integração contínua",
+   "oque": "Rodar os testes sozinhos a cada push com GitHub Actions.",
+   "ponte": "O selo de testes passando no repositório mostra cuidado antes de alguém abrir o código.",
+   "prova": "O que deve impedir um código de entrar na branch principal?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e1-7",
+  "data": {
+   "etapa": 8,
+   "dia": 6,
+   "titulo": "Como uma IA gera texto",
+   "oque": "Tokens, janela de contexto e por que o modelo às vezes inventa.",
+   "ponte": "Quem entende isso sabe quando confiar no código que a IA entrega e quando conferir.",
+   "prova": "Por que uma resposta bem escrita pode estar errada?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve",
+   "data": "2027-01-03",
+   "emp": 0
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e2-7",
+  "data": {
+   "etapa": 1,
+   "dia": 6,
+   "titulo": "System design: por onde começar",
+   "oque": "Antes de desenhar, perguntar quem usa, quantas requisições chegam e o que não pode falhar.",
+   "ponte": "Em entrevista, quem pergunta antes de desenhar já se destaca. Na central, o que não pode acontecer é perder um evento.",
+   "prova": "Quais três perguntas você faria antes de desenhar a central?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e3-7",
+  "data": {
+   "etapa": 2,
+   "dia": 6,
+   "titulo": "Segurança: onde uma API costuma falhar",
+   "oque": "Ler a lista da OWASP e entender a primeira falha: ver dados de outra pessoa só trocando o id.",
+   "ponte": "É uma falha comum e simples: a API confere quem você é, mas esquece de conferir se aquele dado é seu.",
+   "prova": "Na central, o que impede um cliente de ler os eventos de outro?",
+   "link": "https://owasp.org/www-project-api-security/",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e4-7",
+  "data": {
+   "etapa": 3,
+   "dia": 6,
+   "titulo": "System design: idempotência",
+   "oque": "Por que repetir a mesma requisição não pode gerar o efeito duas vezes.",
+   "ponte": "Serviços de pagamento podem reenviar o mesmo aviso. Sem esse cuidado, o cliente é cobrado em dobro.",
+   "prova": "Como sua API reconhece que aquele evento já chegou?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e5-7",
+  "data": {
+   "etapa": 4,
+   "dia": 6,
+   "titulo": "System design: fila",
+   "oque": "Responder rápido a quem enviou, guardar o evento e entregar depois, em segundo plano.",
+   "ponte": "Se o destino estiver lento, quem enviou não espera. Uma tabela no banco já serve de fila, e o Kafka pode vir depois.",
+   "prova": "O que acontece com os eventos se a aplicação cair no meio?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e6-7",
+  "data": {
+   "etapa": 5,
+   "dia": 6,
+   "titulo": "System design: crescer sem reescrever",
+   "oque": "Achar o gargalo e entender o que muda com mais uma cópia da aplicação, com cache ou com um índice.",
+   "ponte": "Começar simples é uma boa decisão quando você sabe qual parte vai apertar primeiro.",
+   "prova": "Com dez vezes mais eventos, o que quebra primeiro na central?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e7-7",
+  "data": {
+   "etapa": 6,
+   "dia": 6,
+   "titulo": "Valor antes do código",
+   "oque": "Descrever o problema do cliente e o ganho antes de escolher a solução.",
+   "ponte": "Quem contrata lembra do problema que sumiu, não da quantidade de código.",
+   "prova": "Que número melhora se o seu projeto der certo?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/e8-7",
+  "data": {
+   "etapa": 7,
+   "dia": 6,
+   "titulo": "Sua história em dois minutos",
+   "oque": "Contar sua trajetória até o Java, com um resultado concreto.",
+   "ponte": "Projeto publicado, SQL e integração valem em qualquer empresa. Comece por eles.",
+   "prova": "Grave sua resposta para: por que você quer trabalhar com Java?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-1",
+  "data": {
+   "etapa": 8,
+   "data": "2026-12-26",
+   "emp": 0,
+   "titulo": "JVM e bytecode",
+   "oque": "O que acontece entre escrever um .java e ver o programa rodar.",
+   "ponte": "O mesmo .jar roda no seu Windows e no servidor Linux da nuvem.",
+   "prova": "Por que o mesmo .jar roda no Windows e no Linux?",
+   "link": "https://dev.java/learn/",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-2",
+  "data": {
+   "etapa": 8,
+   "data": "2026-12-27",
+   "emp": 0,
+   "titulo": "Estudar com IA sem terceirizar",
+   "oque": "Escrever sua solução primeiro e só depois pedir revisão.",
+   "ponte": "Entrevista técnica mostra rápido quem entende o código e quem só copiou.",
+   "prova": "Qual será sua regra para não aceitar código que não sabe explicar?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-3",
+  "data": {
+   "etapa": 8,
+   "data": "2026-12-28",
+   "emp": 0,
+   "titulo": "Tipos e variáveis",
+   "oque": "Tipos primitivos, objetos e quando usar var.",
+   "ponte": "O compilador aponta o erro de tipo antes de o programa rodar.",
+   "prova": "Qual a diferença entre int e Integer?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-4",
+  "data": {
+   "etapa": 8,
+   "data": "2026-12-29",
+   "emp": 0,
+   "titulo": "Strings",
+   "oque": "Por que uma String nunca muda e como comparar textos.",
+   "ponte": "Juntar texto com + dentro de um laço grande é lento. Para isso existe o StringBuilder.",
+   "prova": "O que acontece com a String original quando você chama toUpperCase?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-5",
+  "data": {
+   "etapa": 8,
+   "data": "2026-12-30",
+   "emp": 0,
+   "titulo": "Memória e garbage collector",
+   "oque": "Onde os objetos vivem e quem libera a memória que não é mais usada.",
+   "ponte": "Serviço que fica dias no ar e vai ficando lento costuma ser objeto que ninguém soltou.",
+   "prova": "O que precisa acontecer para um objeto poder ser recolhido?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-6",
+  "data": {
+   "etapa": 8,
+   "data": "2027-01-01",
+   "emp": 0,
+   "titulo": "Métodos e parâmetros",
+   "oque": "Declarar métodos, retornar valores e entender a passagem por valor.",
+   "ponte": "O método recebe uma cópia. Só que a cópia de uma referência aponta para o mesmo objeto.",
+   "prova": "Se o método altera a lista recebida, quem chamou percebe?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-7",
+  "data": {
+   "etapa": 8,
+   "data": "2027-01-02",
+   "emp": 0,
+   "titulo": "Git no dia a dia",
+   "oque": "Commit, branch e pull request, e o que faz um bom commit.",
+   "ponte": "Em time, seu trabalho é visto pelo pull request. Ele também é comunicação.",
+   "prova": "O que a mensagem do commit precisa contar?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-8",
+  "data": {
+   "etapa": 8,
+   "data": "2027-01-02",
+   "emp": 0,
+   "titulo": "Arrumar a vitrine",
+   "oque": "Revisar o perfil do GitHub e conferir os links do currículo e dos projetos.",
+   "ponte": "É das primeiras coisas que um recrutador abre. Tarefa curta, com efeito imediato.",
+   "prova": "Todos os links abrem em uma janela anônima?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 2,
+  "path": "temas/a-9",
+  "data": {
+   "etapa": 8,
+   "data": "2027-01-03",
+   "emp": 0,
+   "titulo": "Ler um stack trace",
+   "oque": "Achar a linha do seu código no meio do erro e seguir a causa.",
+   "ponte": "Procure a primeira linha com o nome do seu pacote e o último Caused by.",
+   "prova": "O que significa Caused by?",
+   "link": "",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 6,
+  "path": "temas/a-10",
+  "data": {
+   "etapa": 8,
+   "data": "2026-12-31",
+   "emp": 0,
+   "titulo": "Laços e condicionais",
+   "oque": "Escolher um caminho com if, else e switch, e repetir com for, for-each e while.",
+   "ponte": "Um = guarda um valor, e == compara. if (ativo = true) compila e entra sempre.",
+   "prova": "Quando você usa for-each, e quando precisa do for com índice?",
+   "link": "https://dev.java/learn/language/constructs/basics/controlling-flow/",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ },
+ {
+  "op": "set",
+  "v": 6,
+  "path": "temas/e1-8",
+  "data": {
+   "etapa": 0,
+   "dia": 6,
+   "titulo": "Herança e polimorfismo",
+   "oque": "Reaproveitar uma classe com extends e super, criar uma classe abstrata e sobrescrever métodos com @Override.",
+   "ponte": "O Spring e o JUnit usam isso por dentro. No seu código, prefira uma interface quando só o combinado é comum.",
+   "prova": "Qual a diferença entre sobrescrever e sobrecarregar um método?",
+   "link": "https://dev.java/learn/language/oop/inheritance/",
+   "estado": "novo",
+   "tipo": "leve"
+  }
+ }
+]

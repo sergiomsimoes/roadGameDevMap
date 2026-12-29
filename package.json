@@ -1,0 +1,6 @@
+{
+  "name": "road-game-dev-map",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "start": "node server.js" }
+}
